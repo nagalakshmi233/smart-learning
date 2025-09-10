@@ -1,0 +1,18 @@
+[
+    {
+      "id": 1,
+      "title": "HTML & CSS Basics",
+      "description": "Learn the foundation of web development with HTML and CSS."
+    },
+    {
+      "id": 2,
+      "title": "JavaScript Essentials",
+      "description": "Understand core JS concepts and build interactive websites."
+    },
+    {
+      "id": 3,
+      "title": "Python for Beginners",
+      "description": "Start coding in Python with practical projects."
+    }
+  ]
+  
